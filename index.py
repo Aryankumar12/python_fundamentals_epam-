@@ -480,48 +480,52 @@
 
 #magic methods
 
-class Student:
-    def __init__(self, name, listt_length):
-        self.listt_length = len(listt_length);
-        self.name = name;
-    def __str__(self):
-        return f"The name is {self.name} and the list length is {self.listt_length}"
+# class Student:
+#     def __init__(self, name, listt_length):
+#         self.listt_length = len(listt_length);
+#         self.name = name;
+#     def __str__(self):
+#         return f"The name is {self.name} and the list length is {self.listt_length}"
 
-    def __repr__(self):
-            return "this is repr used for debugging" + self.listt_length;
+#     def __repr__(self):
+#             return "this is repr used for debugging" + self.listt_length;
     
 
-s = Student("aryan", [1,2,3,4]);
+# s = Student("aryan", [1,2,3,4]);
 
-print(s);
+# print(s);
 
 
-class Add:
-     def __init__(self, value):
-        self.value = value;
-        pass;
-     def __add__(self, other):
-          return self.value + other.value;
+# class Add:
+#      def __init__(self, value):
+#         self.value = value;
+#         pass;
+#      def __add__(self, other):
+#           return self.value + other.value;
 
-a = Add(5);
-b = Add(6);
-print(a+b);
+# a = Add(5);
+# b = Add(6);
+# print(a+b); 
 
-class Mul:
-     def __init__(self, value):
-          self.value = value;
-     def __mul__(self, other):
-          return self.value * other.value;
-a = Mul(5);
-b = Mul(6);
-print(a*b);
+# class Mul:
+#      def __init__(self, value):
+#           self.value = value;
+#      def __mul__(self, other):
+#           return self.value * other.value;
+# a = Mul(5);
+# b = Mul(6);
+# print(a*b);
 
-class FileManager:
-     def __init__(self):
-          self.file = open("file.txt", "w");
-     def __del__(self):
-          self.file.close();
-          print("file closed");
+# class FileManager:
+#      def __init__(self):
+#           self.file = open("file.txt", "w");
+#      def __del__(self):
+#           self.file.close();
+#           print("file closed");
+
+
+
+#to convert json to dict we use json module and json.loads function and to convert dict to json we use json.dumps function
 
 
     
